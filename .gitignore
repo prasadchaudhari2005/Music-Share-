@@ -1,0 +1,11 @@
+# Build artifacts
+bin/
+src/**/bin/
+src/**/obj/
+*.user
+*.suo
+*.pdb
+.vs/
+
+# Old/backup executable in dist (keep dist/UniversalAudioShare.exe)
+dist/UniversalAudioShare-Updated.exe
