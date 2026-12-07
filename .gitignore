@@ -1,11 +1,10 @@
-# Build artifacts
-bin/
-src/**/bin/
-src/**/obj/
+.vs/
+.vscode/
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
 *.user
 *.suo
-*.pdb
-.vs/
-
-# Old/backup executable in dist (keep dist/UniversalAudioShare.exe)
-dist/UniversalAudioShare-Updated.exe
+*.cache
+Thumbs.db
